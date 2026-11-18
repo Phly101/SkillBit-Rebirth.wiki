@@ -8,11 +8,11 @@ Welcome to the engineering wiki for **SkillBit-Rebirth**—a gamified, competiti
 
 ## Quick Navigation
 
-- **[Architecture & System Design](Architecture-and-System-Design)** — Three-transport model (REST, GraphQL, WebSocket), backend modular monolith & ArchUnit rules, Flutter clean/feature layers, and shared conventions.
-- **[Gameplay, Scoring & Progression](Gameplay-Scoring-and-Progression)** — Levels, mandatory vs. optional courses, quiz passing rules, contest scoring/modifiers/bonuses, badge ladder & demotion buffer, growth graph, weak-point detector, and cosmetics/purchases.
-- **[API & Real-Time Events](API-and-Real-Time-Events)** — REST command patterns, error code rules, question/attempt lifecycles, and WebSocket envelope, reconnection, and emission rules.
-- **[Database & Flyway Migrations](Database-and-Flyway-Migrations)** — PostgreSQL conventions, Flyway migration order (`V1`–`V16`), derived vs. stored state, and application-enforced invariants.
-- **[Development & Contributing](Development-and-Contributing)** — Local setup, profiles & environment variables, feature build loop, testing/verification checks, branching, commit prefixes, and PR standards.
+- **[Architecture & System Design](https://github.com/Phly101/SkillBit-Rebirth/wiki/Architecture-&-System-Design)** — Three-transport model (REST, GraphQL, WebSocket), backend modular monolith & ArchUnit rules, Flutter clean/feature layers, and shared conventions.
+- **[Gameplay, Scoring & Progression](https://github.com/Phly101/SkillBit-Rebirth/wiki/Gameplay,-Scoring-&-Progression)** — Levels, mandatory vs. optional courses, quiz passing rules, contest scoring/modifiers/bonuses, badge ladder & demotion buffer, growth graph, weak-point detector, and cosmetics/purchases.
+- **[API & Real-Time Events](https://github.com/Phly101/SkillBit-Rebirth/wiki/API-&-Real%E2%80%90Time-Events)** — REST command patterns, error code rules, question/attempt lifecycles, and WebSocket envelope, reconnection, and emission rules.
+- **[Database & Flyway Migrations](https://github.com/Phly101/SkillBit-Rebirth/wiki/Database-&-Flyway-Migrations)** — PostgreSQL conventions, Flyway migration order (`V1`–`V16`), derived vs. stored state, and application-enforced invariants.
+- **[Development & Contributing](https://github.com/Phly101/SkillBit-Rebirth/wiki/Development-&-Contributing)** — Local setup, profiles & environment variables, feature build loop, testing/verification checks, branching, commit prefixes, and PR standards.
 
 ---
 
@@ -30,6 +30,6 @@ Welcome to the engineering wiki for **SkillBit-Rebirth**—a gamified, competiti
 
 ## Where to Start
 
-1. **Setting up locally?** Read [Development & Contributing](Development-and-Contributing) first.
-2. **Implementing a backend or mobile feature?** Check [Architecture & System Design](Architecture-and-System-Design) and [Gameplay, Scoring & Progression](Gameplay-Scoring-and-Progression) to make sure your business rules and module boundaries line up.
-3. **Working on endpoints, sockets, or schema?** Review [API & Real-Time Events](API-and-Real-Time-Events) and [Database & Flyway Migrations](Database-and-Flyway-Migrations).
+1. **Setting up locally?** Read [Development & Contributing](https://github.com/Phly101/SkillBit-Rebirth/wiki/Development-&-Contributing) first.
+2. **Implementing a backend or mobile feature?** Check [Architecture & System Design](https://github.com/Phly101/SkillBit-Rebirth/wiki/Architecture-&-System-Design) and [Gameplay, Scoring & Progression](https://github.com/Phly101/SkillBit-Rebirth/wiki/Gameplay,-Scoring-&-Progression) to make sure your business rules and module boundaries line up.
+3. **Working on endpoints, sockets, or schema?** Review [API & Real-Time Events](https://github.com/Phly101/SkillBit-Rebirth/wiki/API-&-Real%E2%80%90Time-Events) and [Database & Flyway Migrations](https://github.com/Phly101/SkillBit-Rebirth/wiki/Database-&-Flyway-Migrations).
